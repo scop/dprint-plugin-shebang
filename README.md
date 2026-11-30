@@ -8,7 +8,7 @@ line formatter plugin for [dprint](https://dprint.dev).
 ## Usage
 
 ```shell
-dprint config add scop/shebang
+dprint add npm:dprint-plugin-shebang
 ```
 
 This plugin provides no configuration options.
